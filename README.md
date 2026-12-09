@@ -22,36 +22,32 @@ PG사에서 글로벌 간편결제 연동과 정산·환불을 개발했고, 현
 
 ## 기술 스택
 
-**백엔드**
+**Backend**
 
-![Java](https://img.shields.io/badge/Java-24435C?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-24435C?style=flat-square&logo=springboot&logoColor=white)
-![Spring Batch](https://img.shields.io/badge/Spring_Batch-24435C?style=flat-square&logo=spring&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-24435C?style=flat-square&logo=springsecurity&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-24435C?style=flat-square&logo=hibernate&logoColor=white)
-![QueryDSL](https://img.shields.io/badge/QueryDSL-24435C?style=flat-square)
-![MyBatis](https://img.shields.io/badge/MyBatis-24435C?style=flat-square)
-![Python](https://img.shields.io/badge/Python-24435C?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Batch](https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![JPA](https://img.shields.io/badge/JPA/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![QueryDSL](https://img.shields.io/badge/QueryDSL-0095D5?style=flat-square)
+![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square)
 
-**데이터 · 비동기 처리**
+**Database**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24435C?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-24435C?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-24435C?style=flat-square&logo=redis&logoColor=white)
-![Redis Streams](https://img.shields.io/badge/Redis_Streams-24435C?style=flat-square&logo=redis&logoColor=white)
-![SSE](https://img.shields.io/badge/SSE-24435C?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-**결제 · 인프라 · 배포**
+**Infra & CI/CD**
 
-![Stripe](https://img.shields.io/badge/Stripe-24435C?style=flat-square&logo=stripe&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-24435C?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-24435C?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24435C?style=flat-square&logo=githubactions&logoColor=white)
-![k3s](https://img.shields.io/badge/k3s-24435C?style=flat-square&logo=k3s&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
 
-**모니터링 · 부하 테스트**
+**Monitoring**
 
-![Prometheus](https://img.shields.io/badge/Prometheus-24435C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-24435C?style=flat-square&logo=grafana&logoColor=white)
-![Elastic Stack](https://img.shields.io/badge/Elastic_Stack-24435C?style=flat-square&logo=elastic&logoColor=white)
-![k6](https://img.shields.io/badge/k6-24435C?style=flat-square&logo=k6&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Elastic Stack](https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
