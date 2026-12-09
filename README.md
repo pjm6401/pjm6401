@@ -1,56 +1,57 @@
-### 박정민 · Backend Developer
+# 박정민 · Backend Developer
 
-결제/정산 도메인에서의 경험을 가진 백엔드 개발자입니다.
-WeChat Pay·Alipay+ Open API를 연동하고,
-Spring Batch 정산 성능을 최적화한 경험이 있습니다.
-현재는 레거시 코드의 Hexagonal Architecture 전환과 AI 에이전트 개발 및 AWS 인프라 구축을 진행하고 있습니다.
+**결제·정산과 커머스 백엔드를 개발합니다.**
 
----
+PG사에서 글로벌 간편결제 연동과 정산·환불을 개발했고, 현재는 해외 구매대행 서비스의 결제·리워드와 AI 채팅 백엔드를 개발하고 있습니다.
 
-#### 프로젝트
+## 수행 프로젝트
 
-| 프로젝트 | 설명 | 기술 스택 |
-|----------|------|-----------|
-| [냉비서 백엔드](https://github.com/pjm6401/naengbisuh) | AI 식품 분석 앱 · App Store & Google Play 출시 | Spring Boot, JPA, Gemini AI, PostgreSQL |
-| [ItemReader](https://github.com/pjm6401/ItemReader) | Spring Batch No-Offset 커스텀 Reader | Spring Batch, Querydsl, JPA |
+| 프로젝트 | 담당 업무 |
+| --- | --- |
+| **Koncierge 해외 구매대행 플랫폼** · 디브릭스랩스 | 결제 세션·리워드 원장, 국가별 가격 산정·부분 환불, AI 채팅 백엔드 설계·개발 |
+| **글로벌 간편결제 연동 및 정산·환불** · 아이엘케이코리아 | WeChat Pay·Alipay+ Open API 및 EMVCo QR 연동, 가맹점 오픈, 정산·환불 배치 개발 |
 
-#### 기술 블로그
+## 기술 블로그
 
-| 주제 | 핵심 |
-|------|------|
-| [사진 업로드 API: UX 설계 판단에서 성능 최적화까지](https://velog.io/@pjm6401/냉비서-프로젝트-성능개선1) | UX vs 성능 trade-off · 19초 → 0.2초 · k6 + Grafana |
-| [Refresh Token 디바이스 세션 관리 재설계](https://velog.io/@pjm6401/냉비서-프로젝트-Refresh-Token-재설계) | 디바이스별 세션 격리 · 토큰 재사용 탐지 |
-| [Spring Batch ItemReader No-Offset 커스터마이징](https://velog.io/@pjm6401/Spring-Batch-커스텀-ItemReader) | O(n²) → O(n) · Read 성능 80%+ 개선 |
-| [Spring MVC vs WebFlux: 커널 레벨 동시성 분석](https://velog.io/@pjm6401/Spring-MVC-vs-WebFlux-동시성-처리) | epoll · Non-blocking I/O |
+| 글 | 다룬 내용 |
+| --- | --- |
+| [사진 업로드 API: UX 설계 판단에서 성능 최적화까지](https://velog.io/@pjm6401/냉비서-프로젝트-성능개선1) | 업로드 흐름 개선 · k6·Grafana로 응답 시간 **19초 → 0.2초** 확인 |
+| [Refresh Token 디바이스 세션 관리 재설계](https://velog.io/@pjm6401/냉비서-프로젝트-Refresh-Token-재설계) | 기기별 세션 분리와 토큰 재사용 탐지 |
+| [Spring Batch ItemReader No Offset 커스터마이징](https://velog.io/@pjm6401/Spring-Batch-커스텀-ItemReader) | 마지막 ID 기준으로 조회 · 50만 건을 페이지당 1만 건씩 조회한 테스트에서 **읽기 시간 약 80% 단축** |
+| [Spring MVC vs WebFlux: 커널 레벨 동시성 분석](https://velog.io/@pjm6401/Spring-MVC-vs-WebFlux-동시성-처리) | epoll과 논블로킹 I/O를 중심으로 요청 처리 방식 비교 |
 
-#### 기술 스택
+## 기술 스택
 
-**Backend**
+**백엔드**
 
-![Java](https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Batch](https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![QueryDSL](https://img.shields.io/badge/QueryDSL-0095D5?style=flat-square)
-![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square)
+![Java](https://img.shields.io/badge/Java-24435C?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-24435C?style=flat-square&logo=springboot&logoColor=white)
+![Spring Batch](https://img.shields.io/badge/Spring_Batch-24435C?style=flat-square&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-24435C?style=flat-square&logo=springsecurity&logoColor=white)
+![JPA](https://img.shields.io/badge/JPA-24435C?style=flat-square&logo=hibernate&logoColor=white)
+![QueryDSL](https://img.shields.io/badge/QueryDSL-24435C?style=flat-square)
+![MyBatis](https://img.shields.io/badge/MyBatis-24435C?style=flat-square)
+![Python](https://img.shields.io/badge/Python-24435C?style=flat-square&logo=python&logoColor=white)
 
-**Database**
+**데이터 · 비동기 처리**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24435C?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-24435C?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-24435C?style=flat-square&logo=redis&logoColor=white)
+![Redis Streams](https://img.shields.io/badge/Redis_Streams-24435C?style=flat-square&logo=redis&logoColor=white)
+![SSE](https://img.shields.io/badge/SSE-24435C?style=flat-square)
 
-**Infra & CI/CD**
+**결제 · 인프라 · 배포**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
+![Stripe](https://img.shields.io/badge/Stripe-24435C?style=flat-square&logo=stripe&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-24435C?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-24435C?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24435C?style=flat-square&logo=githubactions&logoColor=white)
+![k3s](https://img.shields.io/badge/k3s-24435C?style=flat-square&logo=k3s&logoColor=white)
 
-**Monitoring**
+**모니터링 · 부하 테스트**
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Elastic Stack](https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white)
-![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-24435C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-24435C?style=flat-square&logo=grafana&logoColor=white)
+![Elastic Stack](https://img.shields.io/badge/Elastic_Stack-24435C?style=flat-square&logo=elastic&logoColor=white)
+![k6](https://img.shields.io/badge/k6-24435C?style=flat-square&logo=k6&logoColor=white)
